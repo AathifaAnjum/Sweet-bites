@@ -1,0 +1,70 @@
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8f0;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #845162;;
+      color: white;
+      padding: 20px;
+      text-align: center;
+      }
+    .offers-section {
+      padding: 30px;
+      text-align: center;
+
+    }
+    .offer-card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      display: inline-block;
+      margin: 15px;
+      width: 280px;
+      transition: transform 0.3s;
+    }
+    .offer-card:hover {
+      transform: scale(1.05);
+    }
+    .offer-card img {
+      width: 50%;
+      border-top-left-radius: 12px;
+      border-top-right-radius: 12px;
+    }
+    .offer-details {
+      padding: 15px;
+    }
+    .offer-details h3 {
+      color: #845162;;
+    }
+    .price {
+      text-decoration: line-through;
+      color: #777;
+    }
+    .discounted-price {
+      color: green;
+      font-size: 1.2em;
+      font-weight: bold;
+    }
+    button {
+      background: #845162;;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+    button:hover {
+      background: #49022a;
+    }
+    footer {
+      background:  #845162;;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top:110px;
+    }
+  
